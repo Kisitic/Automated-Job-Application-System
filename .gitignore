@@ -1,0 +1,72 @@
+# ============================================
+# CV Applier Bot - Git Ignore
+# ============================================
+
+# Environment & Secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+wheels/
+*.manifest
+*.spec
+venv/
+.venv/
+ENV/
+env/
+.Python
+
+# Database
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Data & User Content
+data/
+logs/
+screenshots/
+*.log
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.docx
+*.txt
+
+# IDE & Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Playwright
+playwright/.cache/
+
+# OS Files
+*.bak
+*.tmp
+.Trash-*
